@@ -106,7 +106,7 @@ export default function Hero() {
               height={380}
               priority
               sizes="(max-width: 767px) 240px, 320px"
-              className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_75%,transparent_100%)] object-cover drop-shadow-[0_0_80px_rgba(0,0,0,0.9)]"
+              className="h-auto w-full object-cover drop-shadow-[0_0_80px_rgba(0,0,0,0.9)]"
             />
             <ChainsOverlay isLocked={isLocked} />
           </div>
