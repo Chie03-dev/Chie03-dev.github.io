@@ -95,7 +95,9 @@ export default function Hero() {
               portrait into the page instead of ending on a hard cut. */}
           <div className="relative w-full" data-cage-drift>
             {/* Pulsing black glow behind portrait so it blends into the page */}
-            <div className="absolute inset-0 -z-10 bg-black/70 rounded-full blur-[200px] animate-pulse" />
+            <div
+              className="absolute -inset-[25%] -z-10 bg-black/80 rounded-full blur-[240px] animate-pulse"
+            />
 
             <Image
               src="/portrait.webp"
