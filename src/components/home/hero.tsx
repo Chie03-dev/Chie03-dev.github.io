@@ -94,8 +94,8 @@ export default function Hero() {
           {/* The photo and its cage share one box, so the mask fade grounds the
               portrait into the page instead of ending on a hard cut. */}
           <div className="relative w-full" data-cage-drift>
-            {/* Pulsing black fade behind portrait so it blends into the page */}
-            <div className="absolute -inset-4 -z-10 bg-black/35 rounded-full blur-[100px] animate-pulse" />
+            {/* Pulsing black glow behind portrait so it blends into the page */}
+            <div className="absolute inset-0 -z-10 bg-black/70 rounded-full blur-[200px] animate-pulse" />
 
             <Image
               src="/portrait.webp"
@@ -104,7 +104,7 @@ export default function Hero() {
               height={380}
               priority
               sizes="(max-width: 767px) 240px, 320px"
-              className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_75%,transparent_100%)] object-cover"
+              className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_75%,transparent_100%)] object-cover drop-shadow-[0_0_80px_rgba(0,0,0,0.9)]"
             />
             <ChainsOverlay isLocked={isLocked} />
           </div>
