@@ -94,6 +94,9 @@ export default function Hero() {
           {/* The photo and its cage share one box, so the mask fade grounds the
               portrait into the page instead of ending on a hard cut. */}
           <div className="relative w-full" data-cage-drift>
+            {/* Pulsing black fade behind portrait so it blends into the page */}
+            <div className="absolute -inset-4 -z-10 bg-black/35 rounded-full blur-[100px] animate-pulse" />
+
             <Image
               src="/portrait.webp"
               alt="Portrait of Alchie O. Andilab"
