@@ -94,11 +94,6 @@ export default function Hero() {
           {/* The photo and its cage share one box, so the mask fade grounds the
               portrait into the page instead of ending on a hard cut. */}
           <div className="relative w-full" data-cage-drift>
-            {/* Pulsing black glow behind portrait so it blends into the page */}
-            <div
-              className="absolute -inset-[25%] -z-10 bg-black/80 rounded-full blur-[240px] animate-pulse"
-            />
-
             <Image
               src="/portrait.webp"
               alt="Portrait of Alchie O. Andilab"
@@ -106,7 +101,7 @@ export default function Hero() {
               height={380}
               priority
               sizes="(max-width: 767px) 240px, 320px"
-              className="h-auto w-full object-cover drop-shadow-[0_0_80px_rgba(0,0,0,0.9)]"
+              className="h-auto w-full object-cover"
             />
             <ChainsOverlay isLocked={isLocked} />
           </div>
