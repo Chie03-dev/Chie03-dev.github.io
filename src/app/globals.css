@@ -52,7 +52,7 @@
  * card from the page.
  */
 .dark {
-  --background: oklch(0.11 0.012 25);
+  --background: oklch(0 0 0);
   --foreground: oklch(0.88 0.01 25);
   --card: oklch(0.16 0.018 24);
   --card-foreground: oklch(0.88 0.01 25);
